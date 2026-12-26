@@ -1,0 +1,12 @@
+{
+ "name":"NUTRI TRACKER",
+ "short_name":"NUTRI",
+ "description":"Дневник питания",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "orientation":"portrait",
+ "background_color":"#0b100d",
+ "theme_color":"#101912",
+ "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
